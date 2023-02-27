@@ -1,4 +1,5 @@
-* Update `getVersion()` in https://github.com/trinnguyen/bahndsl/tree/master/src/de.uniba.swt.dsl/src/de/uniba/swt/dsl/generator/Main.java
+* Update `getVersion()`
+  * https://github.com/trinnguyen/bahndsl/tree/master/src/de.uniba.swt.dsl/src/de/uniba/swt/dsl/generator/Main.java
 * Update `version`
   * https://github.com/trinnguyen/bahndsl/tree/master/src/de.uniba.swt.dsl.product.rcp/BahnIDE.product
 * Update `version`
