@@ -19,6 +19,4 @@
   * https://github.com/trinnguyen/bahndsl/tree/master/src/de.uniba.swt.dsl.target/pom.xml
   * https://github.com/trinnguyen/bahndsl/tree/master/src/de.uniba.swt.dsl.tests/pom.xml
   * https://github.com/trinnguyen/bahndsl/tree/master/src/pom.xml
-* Update `"version"`
-  * https://github.com/trinnguyen/bahndsl/tree/master/src/vscode-bahn/package.json
 * Update version in [README.md](https://github.com/trinnguyen/bahndsl/blob/master/README.md)
