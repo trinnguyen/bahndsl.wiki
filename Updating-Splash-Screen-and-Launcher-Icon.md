@@ -25,13 +25,42 @@ icon_512x512@2x.png
 iconutil --convert icns icons.iconset
 ```
 
-3. Put the icon set into `/src/de.uniba.swt.dsl.product/icons`
+3. Put the icon set into `/src/de.uniba.swt.dsl.product/icons/`
 
 4. Make the Bahn IDE project aware of the icons. Add the following icon details to [BahnIDE.product](https://github.com/trinnguyen/bahndsl/blob/master/src/de.uniba.swt.dsl.product.rcp/BahnIDE.product):
 ```
 <product>
   <launcher name="Bahn IDE">
     <macosx icon="de.uniba.swt.dsl.product/icons/icons.icns"/>
+  </launcher>
+</product>
+```
+
+## Windows
+1. Create the following versions of the icon filenames, resolutions, and bit depth:
+  * icon-256.bmp: 256x256, 32 bit (RGB / Alpha Channel)
+  * icon-48.bmp: 48x48, 32 bit (RGB / Alpha Channel)
+  * icon-32.bmp: 32x32, 32 bit (RGB / Alpha Channel)
+  * icon-16.bmp: 16x16, 32 bit (RGB / Alpha Channel)
+  * icon-48i.bmp: 48x48, 8 bit (256 colours)
+  * icon-32i.bmp: 32x32, 8 bit (256 colours)
+  * icon-16i.bmp: 16x16, 8 bit (256 colours)
+
+2. Put the icon files into `/src/de.uniba.swt.dsl.product/icons/`
+
+3. Make the Bahn IDE project aware of the icons. Add the following icon details to [BahnIDE.product](https://github.com/trinnguyen/bahndsl/blob/master/src/de.uniba.swt.dsl.product.rcp/BahnIDE.product):
+```
+<product>
+  <launcher name="Bahn IDE">
+    <win useIco="true">
+      <bmp winSmallHigh="de.uniba.swt.dsl.product/icons/icon-16.bmp"
+           winSmallLow="de.uniba.swt.dsl.product/icons/icon-16i.bmp"
+           winMediumHigh="de.uniba.swt.dsl.product/icons/icon-32.bmp"
+           winMediumLow="de.uniba.swt.dsl.product/icons/icon-32i.bmp"
+           winLargeHigh="de.uniba.swt.dsl.product/icons/icon-48.bmp"
+           winLargeLow="de.uniba.swt.dsl.product/icons/icon-48i.bmp"
+           winExtraLargeHigh="de.uniba.swt.dsl.product/icons/icon-256.bmp"/>
+    </win>
   </launcher>
 </product>
 ```
