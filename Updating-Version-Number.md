@@ -1,6 +1,7 @@
 * Update `getVersion()`
   * https://github.com/trinnguyen/bahndsl/tree/master/src/de.uniba.swt.dsl/src/de/uniba/swt/dsl/generator/Main.java
-* Update `version`
+* Update `version` and copyright
+  * https://github.com/trinnguyen/bahndsl/tree/master/src/de.uniba.swt.dsl.product/plugin.xml
   * https://github.com/trinnguyen/bahndsl/tree/master/src/de.uniba.swt.dsl.product.rcp/BahnIDE.product
 * Update `version`
   * https://github.com/trinnguyen/bahndsl/blob/master/src/build.gradle
