@@ -25,4 +25,13 @@ icon_512x512@2x.png
 iconutil --convert icns icons.iconset
 ```
 
-3. Make the Bahn IDE project aware of the icons:
+3. Put the icon set into `/src/de.uniba.swt.dsl.product/icons`
+
+4. Make the Bahn IDE project aware of the icons. Add the following icon details to [BahnIDE.product](https://github.com/trinnguyen/bahndsl/blob/master/src/de.uniba.swt.dsl.product.rcp/BahnIDE.product):
+```
+<product>
+  <launcher name="Bahn IDE">
+    <macosx icon="de.uniba.swt.dsl.product/icons/icons.icns"/>
+  </launcher>
+</product>
+```
