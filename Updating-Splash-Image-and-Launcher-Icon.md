@@ -1,7 +1,7 @@
 # Creating a Splash Image
 We assume that you already have a splash image with 500 * 330 pixel dimensions.
 
-1. Convert the splash image into a 32-bit BMP file
+1. Convert the splash image into a 24-bit BMP file. Windows is very sensitive to the formatting of the BMP file!
 
 2. Put the splash image into `/src/de.uniba.swt.dsl.product/`
 
@@ -47,7 +47,7 @@ iconutil --convert icns icons.iconset
 ```
 
 ## Windows
-1. Create the following versions of the icon filenames, resolutions, and bit depth:
+1. Create the following versions of the icon filenames with the exact resolutions and bit depth. Windows is very sensitive to the formatting of the BMP file!
   * icon-256.bmp: 256x256, 32 bit (RGB / Alpha Channel)
   * icon-48.bmp: 48x48, 32 bit (RGB / Alpha Channel)
   * icon-32.bmp: 32x32, 32 bit (RGB / Alpha Channel)
