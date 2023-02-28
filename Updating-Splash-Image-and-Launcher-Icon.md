@@ -1,6 +1,16 @@
-# Creating a Splash Screen
-We assume that you already have a splash screen image with 500 * 330 pixel dimensions.
+# Creating a Splash Image
+We assume that you already have a splash image with 500 * 330 pixel dimensions.
 
+1. Convert the splash image into a 32-bit BMP file
+
+2. Put the splash image into `/src/de.uniba.swt.dsl.product/`
+
+3. Make the Bahn IDE project aware of the splash image. Add the following location detail to [BahnIDE.product](https://github.com/trinnguyen/bahndsl/blob/master/src/de.uniba.swt.dsl.product.rcp/BahnIDE.product):
+```xml
+<product>
+  <splash location="de.uniba.swt.dsl.product"/>
+</product>
+```
 
 # Creating a Launcher Icon
 We assume that you already have a high resolution icon image with square dimensions.
@@ -28,7 +38,7 @@ iconutil --convert icns icons.iconset
 3. Put the icon set into `/src/de.uniba.swt.dsl.product/icons/`
 
 4. Make the Bahn IDE project aware of the icons. Add the following icon details to [BahnIDE.product](https://github.com/trinnguyen/bahndsl/blob/master/src/de.uniba.swt.dsl.product.rcp/BahnIDE.product):
-```
+```xml
 <product>
   <launcher name="Bahn IDE">
     <macosx icon="de.uniba.swt.dsl.product/icons/icons.icns"/>
@@ -49,7 +59,7 @@ iconutil --convert icns icons.iconset
 2. Put the icon files into `/src/de.uniba.swt.dsl.product/icons/`
 
 3. Make the Bahn IDE project aware of the icons. Add the following icon details to [BahnIDE.product](https://github.com/trinnguyen/bahndsl/blob/master/src/de.uniba.swt.dsl.product.rcp/BahnIDE.product):
-```
+```xml
 <product>
   <launcher name="Bahn IDE">
     <win useIco="true">
