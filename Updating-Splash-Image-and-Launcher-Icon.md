@@ -47,7 +47,7 @@ iconutil --convert icns icons.iconset
 ```
 
 ## Windows
-1. Create the following versions of the icon filenames with the exact resolutions and bit depth. Windows is very sensitive to the formatting of the BMP file!
+1. Create the following versions of the icon filenames with the exact resolutions and bit depth. Windows is very sensitive to the formatting of the BMP file! Use a tool such as https://redketchup.io/icon-converter.
   * icon-256.bmp: 256x256, 32 bit (RGB / Alpha Channel)
   * icon-48.bmp: 48x48, 32 bit (RGB / Alpha Channel)
   * icon-32.bmp: 32x32, 32 bit (RGB / Alpha Channel)
