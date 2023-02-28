@@ -21,3 +21,6 @@
   * https://github.com/trinnguyen/bahndsl/tree/master/src/de.uniba.swt.dsl.tests/pom.xml
   * https://github.com/trinnguyen/bahndsl/tree/master/src/pom.xml
 * Update version in [README.md](https://github.com/trinnguyen/bahndsl/blob/master/README.md)
+* Update splash image
+  * https://github.com/trinnguyen/bahndsl/blob/master/src/de.uniba.swt.dsl.product/splash.pptx
+  * [Regenerate BMP](https://github.com/trinnguyen/bahndsl/wiki/Updating-Splash-Image-and-Launcher-Icon#creating-a-splash-image)
