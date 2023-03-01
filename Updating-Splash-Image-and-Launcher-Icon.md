@@ -75,7 +75,7 @@ iconutil --convert icns icons.iconset
 </product>
 ```
 
-## Creating Window Icons
+# Creating a Window Icon
 1. Use the Launcher icons to create PNG files with the following resolutions:
 * 16x16
 * 32x32
