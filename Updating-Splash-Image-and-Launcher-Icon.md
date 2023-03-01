@@ -74,3 +74,28 @@ iconutil --convert icns icons.iconset
   </launcher>
 </product>
 ```
+
+## Creating Window Icons
+1. Use the Launcher icons to create PNG files with the following resolutions:
+* 16x16
+* 32x32
+* 48x48
+* 64x64
+* 128x128
+* 256x256
+
+2. Put the icons into `/src/de.uniba.swt.dsl.product/icons/`
+
+3. Make the Bahn IDE project aware of the icons. Add the following icon details to [plugin.xml](https://github.com/trinnguyen/bahndsl/blob/9aa81897aae0d9da9231933122153ea52121c8d2/src/de.uniba.swt.dsl.product/plugin.xml):
+```xml
+<plugin>
+  <extension>
+    <product>
+      <property
+        name="windowImages"
+        value="icons/icon-16.png,icons/icon-32.png,icons/icon-48.png,icons/icon-64.png,icons/icon-128.png,icons/icon-256.png">
+      </property>
+    </product>
+  </extension>
+</plugin>
+```
