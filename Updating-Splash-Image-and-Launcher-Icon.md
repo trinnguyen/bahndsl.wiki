@@ -1,7 +1,7 @@
 # Creating a Splash Image
 We assume that you already have a splash image with 500 * 330 pixel dimensions.
 
-1. Convert the splash image into a 24-bit BMP file. Windows is very sensitive to the formatting of the BMP file!
+1. Convert the splash image into a 24-bit BMP file. Windows is very sensitive to the formatting of the BMP file! The BMP must be saved without colour space information in order for it to be loaded and the colours displayed correctly. See [updating branding](https://wiki.eclipse.org/Platform-releng/Updating_Branding#Splash_screen).
 
 2. Put the splash image into `/src/de.uniba.swt.dsl.product/`
 
