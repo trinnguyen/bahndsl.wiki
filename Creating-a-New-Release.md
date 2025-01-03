@@ -1,3 +1,5 @@
+# Update version number
+
 * Update `getVersion()`
   * https://github.com/trinnguyen/bahndsl/tree/master/src/de.uniba.swt.dsl/src/de/uniba/swt/dsl/generator/Main.java
 * Update `version` and copyright
@@ -24,3 +26,13 @@
 * Update splash image
   * https://github.com/trinnguyen/bahndsl/blob/master/src/de.uniba.swt.dsl.product/splash.pptx
   * [Regenerate BMP](https://github.com/trinnguyen/bahndsl/wiki/Updating-Splash-Image-and-Launcher-Icon#creating-a-splash-image)
+
+# Publish a new release
+
+1. Go to the [Releases](https://github.com/trinnguyen/bahndsl/releases) page.
+2. Click on the `Draft a new release` button.
+3. Create a new tag based on the new version number, e.g., `v1.0.6`.
+4. Click on the `Generate release notes` button. You can add extra details to the generated release notes.
+5. Attach the following binaries: Bahn (language) server, Bahn compiler, and Bahn IDEs.
+5. Click on the `Publish release` button to create the new release.
+6. Check that all links to the latest release are correct.
